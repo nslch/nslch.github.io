@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.baerafamily.keeper",
+        "sha256_cert_fingerprints": ["76:9F:FE:E1:52:36:58:19:0B:A8:0A:15:FF:D9:8C:4D:22:E2:B4:C4:1D:38:6C:00:1D:B9:88:9C:98:A6:21:F2"]
+      }
+    }]
